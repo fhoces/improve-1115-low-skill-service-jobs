@@ -1,0 +1,31 @@
+Frozen before any regression was run. Clock: Thu Dec 24 21:40:11 PST 2026
+Study 1115, Autor and Dorn 2013. Builder: claude-opus-5-6.
+
+MAIN NUMBER
+Table 5, panel B, column 7 (article page 1580): 2SLS coefficient of the start-of-period routine share, 0.149, standard error 0.056, N 2,166, R squared 0.264.
+Authors' log: 0.1489677, error 0.0556309, R squared 0.2637.
+
+MATCH RULE (word for word from the plan)
+"the coefficient rounds to 0.149, and equals the log at five digits."
+
+STOP (word for word from the plan)
+"A coefficient of panel B differs from the log at the fourth digit after the error formula was tested."
+
+TESTS THAT MUST FAIL THE MATCH RULE
+1. Least squares in place of 2SLS (panel A, column 7).
+2. The 2SLS regression of column 7 without weights.
+Added here: 3. column 7 without the covariate for low-wage workers (one covariate dropped).
+4. For the standard error only: column 7 with errors not clustered must not give 0.0556309.
+
+CHOICES THE CODE LEAVES OPEN (they depend on Stata, not on the text of the do-file)
+a. Small-sample factor of the clustered error of ivregress without the option small. Candidates: none; G/(G-1); G/(G-1)*(N-1)/N; G/(G-1)*(N-1)/(N-k).
+   The factor is chosen on Table 5 panel B column 1 only (not the main column), then kept for all others.
+b. regress with cluster: G/(G-1)*(N-1)/(N-k), k with the constant. Tested on Table 5 panel A column 1.
+c. State dummies: the lowest state code is the omitted one (stated in the log).
+d. Weights: analytic weights, scaled to sum to N. Matters only for the root mean squared error.
+e. Missing values: a row with a missing value in any variable of the command leaves that regression. Only d_rpc has blanks in the samples used.
+f. The file stores most variables in single precision; the arithmetic is in double precision.
+
+ALREADY SEEN OF THE RESULT
+The printed Tables 3, 4, 5 and 6, and parts of the log (the regression of the main number, the first regression of Table 3, the summary by year). The shape,
+the variable list and the count of blanks of the data file. No regression of ours has been run.

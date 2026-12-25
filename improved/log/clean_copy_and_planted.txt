@@ -1,0 +1,6 @@
+Clean copy, Thu Dec 24 21:42:09 PST 2026: outputs identical to out/ (6 files)
+Planted errors, each in its own copy:
+- sample of panel B from 1970: exit 1, 13 failed lines; FAIL  MAIN NUMBER, Table 5 B column 7, coefficient (rounds to the printed one and equals the log at five digits): -1.8917760 against .1489677 in the log and 0.149 printed
+- one instrument of a wrong year: exit 1, 17 failed lines; FAIL  MAIN NUMBER, Table 5 B column 7, coefficient (rounds to the printed one and equals the log at five digits): 0.0801086 against .1489677 in the log and 0.149 printed
+- residuals from the fitted regressors: exit 1, 12 failed lines; PASS  MAIN NUMBER, Table 5 B column 7, coefficient (rounds to the printed one and equals the log at five digits): 0.1489677 against .1489677 in the log and 0.149 printed
+- state dummies shifted by one: exit 1, 13 failed lines; PASS  MAIN NUMBER, Table 5 B column 7, coefficient (rounds to the printed one and equals the log at five digits): 0.1489677 against .1489677 in the log and 0.149 printed

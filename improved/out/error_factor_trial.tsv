@@ -1,0 +1,9 @@
+command	factor	errors	same_digits	error_ours	error_log
+regress	none	51	0	0.0313204	.0320238
+regress	g	51	0	0.0316519	.0320238
+regress	g_n	51	0	0.0316446	.0320238
+regress	full	51	51	0.0320238	.0320238
+ivregress	none	51	51	0.0350302	.0350302
+ivregress	g	51	0	0.0354009	.0350302
+ivregress	g_n	51	0	0.0353927	.0350302
+ivregress	full	51	0	0.0358169	.0350302

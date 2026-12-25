@@ -1,0 +1,11 @@
+choice	what we did	where in the paper or code	does it move the main number
+Small-sample factor of the clustered error, 2SLS	None. Four candidates tried on Table 5 panel B column 1; only this one gives the 51 errors of the log	the authors' file does not use the option small of ivregress	no (error only)
+Small-sample factor of the clustered error, least squares	G/(G-1) x (N-1)/(N-k), k with the constant. Tested on Table 5 panel A column 1	default of regress with cluster()	no (error only)
+Omitted state	The lowest state code. 47 dummies for 48 states	czone_analysis.do line 21; the log states it	no (moves only the constant and the state terms)
+Weights	timepwt48, scaled to sum to the number of rows of the regression	[aw=timepwt48] in every command; notes to Tables 3 to 6	yes: without weights 0.217
+Missing values	A row with a blank in a variable of the regression is left out of that regression. Happens only for the computer measure of Table 3, panel A	default of Stata; note to Table 3 (N = 675, 660, 1,335)	no blanks in Table 5
+Precision	The file stores most variables in single precision; the arithmetic is in double precision	default of Stata	no
+R squared of 2SLS	One minus the residual over the total sum of squares, weighted, residuals from the actual regressors	default of ivregress	no
+Stars	t distribution with 47 degrees of freedom for least squares, normal distribution for 2SLS	the P columns of the log; notes to the tables	no
+Column 6 of panel C	The share of low-wage workers stays in lagged level, so the column equals column 6 of panel B	czone_analysis.do line 72; note to Table 5 names columns 2-5 and 7 only	no
+Collinearity	A test stops the run if regressors are collinear. It never happens in the 40 regressions, and the log drops none	log	no

@@ -1,0 +1,37 @@
+PASS  factor of the error in regress, Table 5 A column 1: expected full, best full
+PASS  factor of the error in ivregress, Table 5 B column 1: form none, 51 of 51 errors with the digits of the log
+PASS  MAIN NUMBER, Table 5 B column 7, coefficient (rounds to the printed one and equals the log at five digits): 0.1489677 against .1489677 in the log and 0.149 printed
+PASS  main number, standard error: 0.0556309 against .0556309
+PASS  main number, observations: 2166 against 2166
+PASS  main number, R squared: 0.2637 against 0.2637
+PASS  the 40 models are the 40 commands repeated in the log: 40 of 40
+PASS  Table 3, every coefficient has the digits of the log: 301 of 301 (largest distance 0.50 units of the last digit)
+PASS  Table 3, every error has the digits of the log: 301 of 301 (largest distance 0.49 units of the last digit)
+PASS  Table 3, observations, clusters, R squared and root MSE: 6 of 6 regressions
+PASS  Table 4, every coefficient has the digits of the log: 245 of 245 (largest distance 0.50 units of the last digit)
+PASS  Table 4, every error has the digits of the log: 245 of 245 (largest distance 0.50 units of the last digit)
+PASS  Table 4, observations, clusters, R squared and root MSE: 5 of 5 regressions
+PASS  Table 5, every coefficient has the digits of the log: 1113 of 1113 (largest distance 0.50 units of the last digit)
+PASS  Table 5, every error has the digits of the log: 1113 of 1113 (largest distance 0.50 units of the last digit)
+PASS  Table 5, observations, clusters, R squared and root MSE: 21 of 21 regressions
+PASS  Table 6, every coefficient has the digits of the log: 413 of 413 (largest distance 0.50 units of the last digit)
+PASS  Table 6, every error has the digits of the log: 413 of 413 (largest distance 0.50 units of the last digit)
+PASS  Table 6, observations, clusters, R squared and root MSE: 8 of 8 regressions
+PASS  Table 4 B, mean and standard deviation by period, against the log: 5 of 5 periods
+PASS  Table 3 as printed, coefficients, errors, means and deviations: 12 of 12 the same
+PASS  Table 3 as printed, stars: 6 of 6 the same
+PASS  Table 3 as printed, R squared: 6 of 6 the same
+PASS  Table 4 as printed, coefficients, errors, means and deviations: 30 of 30 the same
+PASS  Table 4 as printed, stars: 10 of 10 the same
+PASS  Table 4 as printed, R squared: 5 of 5 the same
+PASS  Table 5 as printed, coefficients, errors, means and deviations: 70 of 70 the same
+PASS  Table 5 as printed, stars: 35 of 35 the same
+FAIL  Table 5 as printed, R squared: 18 of 21 the same; not the same: panel A column 7 printed 0.233, ours 0.265; panel B column 6 printed 0.182, ours 0.184; panel C column 6 printed 0.182, ours 0.184
+PASS  Table 6 as printed, coefficients, errors, means and deviations: 26 of 26 the same
+PASS  Table 6 as printed, stars: 13 of 13 the same
+FAIL  Table 6 as printed, R squared: 7 of 8 the same; not the same: column 5 printed 0.19, ours 0.18
+PASS  test that must fail: least squares in place of 2SLS: 0.1105711 against .1489677, it does not match, as it should
+PASS  test that must fail: no weights: 0.2165642 against .1489677, it does not match, as it should
+PASS  test that must fail: the share of low-wage workers left out: 0.1224533 against .1489677, it does not match, as it should
+PASS  test that must fail: standard error without clusters: 0.0482730 against .0556309, it does not match, as it should
+36 checks, 2 failed
