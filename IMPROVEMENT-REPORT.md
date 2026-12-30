@@ -5,8 +5,8 @@
 | Study | The Growth of Low-Skill Service Jobs and the Polarization of the US Labor Market |
 | Authors | David H. Autor and David Dorn, 2013 |
 | Version used | American Economic Review 103(5), 1553-1597, https://doi.org/10.1257/aer.103.5.1553 |
-| Census score before | 4 of 7: code and data are public, and the code needs Stata, a licensed program |
-| Census score after | 6 of 7: the main result runs again with free software from the authors' processed data; marks "our translation; the authors' processed data" |
+| Census score before | 3 of 6: code and data are public, and the code needs Stata, a licensed program |
+| Census score after | 5 of 6: the main result runs again with free software from the authors' processed data; marks "our translation; the authors' processed data" |
 | Date | 24 December 2026 |
 | Done by | Claude Opus 5.6 (claude-opus-5-6), under the census project's improvement protocol |
 | Cost | 2.90 dollars at API list prices: 1.62 for the searches, the code and its checks and 1.28 for the second check and this repository |
