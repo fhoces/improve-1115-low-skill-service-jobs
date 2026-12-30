@@ -89,3 +89,7 @@ The command prints the checks and writes the results to `out`. It stops with a m
 - `out/against_printed_tables.tsv`: our run beside the printed tables.
 - `out/error_factor_trial.tsv`: the trial of the small-sample factor. `out/choices.tsv`: the choices.
 - The program also writes `out/coefficients_against_log.tsv`, every coefficient beside the log. It nearly repeats the authors' log, so it is not in the repository.
+
+## Note of 29 December 2026: the 10 percent match rule
+
+On 29 December 2026 the project lead changed the census project's match rule: a re-run number matches when it is within 10 percent of the printed number and in the same direction. The condition that it also round to the printed digits was dropped, and a printed bound is compared as the printed number. The rules for a match stated in this file are those in force when it was written (within 4 percent, and in some cases rounding to the printed digits). Under the new rule the level of this study, 5 of 6, does not change.
